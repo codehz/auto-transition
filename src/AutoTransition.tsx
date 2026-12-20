@@ -202,12 +202,10 @@ export function AutoTransition<T extends ElementType | undefined>({
   // Keep latest transition without reinstalling DOM interceptors when the
   // caller passes an inline plugin object each render. Recompile only when the
   // plugin identity changes; stable module-scope presets hit a WeakMap cache.
-  const transitionSourceRef = useRef(transition);
   const transitionRef = useRef<CompiledTransitionPlugin | undefined>(normalizeTransition(transition));
-  if (transitionSourceRef.current !== transition) {
-    transitionSourceRef.current = transition;
+  useEffect(() => {
     transitionRef.current = normalizeTransition(transition);
-  }
+  }, [transition]);
 
   useEffect(() => {
     const exiting = new Set<Element>();

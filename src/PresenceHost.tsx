@@ -56,7 +56,6 @@ interface AutoPresenceAttributes extends HTMLAttributes<HTMLElement> {
   "presence-ref"?: (target: HTMLElement) => () => void;
 }
 
-/* eslint-disable @typescript-eslint/no-namespace */
 declare module "react/jsx-runtime" {
   namespace JSX {
     interface IntrinsicElements {

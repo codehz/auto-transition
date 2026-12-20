@@ -1,0 +1,53 @@
+[fmt]
+printWidth = 120
+tabWidth = 2
+
+[lint]
+ignorePatterns = ["dist/**", "node_modules/**"]
+
+[lint.rules]
+# typescript-eslint recommended (already on by default, made explicit here)
+"typescript/no-namespace" = "error"
+
+# eslint-plugin-react recommended (react-in-jsx-scope off for the new JSX transform)
+"react/display-name" = "error"
+"react/jsx-key" = "error"
+"react/jsx-no-comment-textnodes" = "error"
+"react/jsx-no-duplicate-props" = "error"
+"react/jsx-no-target-blank" = "error"
+"react/jsx-no-undef" = "error"
+"react/jsx-uses-react" = "error"
+"react/jsx-uses-vars" = "error"
+"react/no-children-prop" = "error"
+"react/no-danger-with-children" = "error"
+"react/no-deprecated" = "error"
+"react/no-direct-mutation-state" = "error"
+"react/no-find-dom-node" = "error"
+"react/no-is-mounted" = "error"
+"react/no-render-return-value" = "error"
+"react/no-string-refs" = "error"
+"react/no-unescaped-entities" = "error"
+"react/no-unknown-property" = "error"
+"react/no-unsafe" = "error"
+"react/prop-types" = "error"
+"react/react-in-jsx-scope" = "off"
+"react/require-render-return" = "error"
+
+# eslint-plugin-react-hooks recommended
+"react/rules-of-hooks" = "error"
+"react/exhaustive-deps" = "warn"
+"react/static-components" = "error"
+"react/use-memo" = "error"
+"react/component-hook-factories" = "error"
+"react/preserve-manual-memoization" = "error"
+"react/incompatible-library" = "warn"
+"react/immutability" = "error"
+"react/globals" = "error"
+"react/refs" = "error"
+"react/set-state-in-effect" = "error"
+"react/error-boundaries" = "error"
+"react/purity" = "error"
+"react/set-state-in-render" = "error"
+"react/unsupported-syntax" = "warn"
+"react/config" = "error"
+"react/gating" = "error"

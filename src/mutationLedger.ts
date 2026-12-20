@@ -24,14 +24,10 @@ export function createMutationLedger<T, ExitMeta>(): MutationLedger<T, ExitMeta>
 }
 
 export type NoteRemoveResult<ExitMeta> =
-  | { action: "already-exiting" }
-  | { action: "drop-transient-enter" }
-  | { action: "schedule-exit"; meta: ExitMeta };
+  { action: "already-exiting" } | { action: "drop-transient-enter" } | { action: "schedule-exit"; meta: ExitMeta };
 
 export type NoteInsertResult<ExitMeta> =
-  | { action: "cancel-exit"; meta: ExitMeta }
-  | { action: "enter" }
-  | { action: "persist" };
+  { action: "cancel-exit"; meta: ExitMeta } | { action: "enter" } | { action: "persist" };
 
 /**
  * Note an element remove. Does not perform DOM or style writes.

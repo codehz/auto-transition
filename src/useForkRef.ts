@@ -11,6 +11,6 @@ export function useForkRef<T>(...refs: (Ref<T> | null | undefined)[]): (node: T 
         }
       }
     });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // eslint-disable-next-line react-hooks/exhaustive-deps, react-hooks/use-memo
   }, refs);
 }
